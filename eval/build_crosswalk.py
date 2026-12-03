@@ -259,6 +259,20 @@ MANUAL = {
                       "min 2 v 2 G (element 593); exact-name match in the 2024-25 and "
                       "2025-26 crosswalks; GW11 debutant (90 min) absent from the frozen "
                       "2026 listing (F4, 24 Nov 2026)"),
+        # D1 (3 Dec 2026, owner-approved): the GW12 debutant behind the 30 Nov ACTION
+        # REQUIRED. Bundesliga history only (Paderborn's 2. Bundesliga is not covered),
+        # so no EPL aggregate row; the id comes from the Internet Archive's copies of
+        # understat.com, U1's method, as for Gboho and Emegha.
+        632: ("13866", "Ilyas Ansah; Hull City FWD; Bundesliga history only (Union Berlin "
+                       "2025-26), so no EPL aggregate row; id read from the Internet "
+                       "Archive's copies of understat.com team/Union_Berlin/2025 "
+                       "(2025-12-02: 12 games 870 min 4 G 1 A), getLeagueData/Bundesliga/2025 "
+                       "(2026-02-08: 21 games 1415 min 5 G 1 A; the only Ansah/Ilyas of 466) "
+                       "and player/13866 (2026-02-10, 'Ilyas Ansah | Union Berlin'); Union "
+                       "Berlin -> Hull City announced 1 Sep 2026 (fc-union-berlin.de, "
+                       "bundesliga.com), FPL rows from GW3 -- MEDIUM confidence, "
+                       "understat.com unreachable on 3 Dec 2026; GW12 debutant (6 min) "
+                       "absent from the 2026 listing frozen at GW8 (D1)"),
     },
     "2024-25": {
         9: ("7752", "Gabriel Martinelli; Arsenal MID; 2284v2310 min, 8v8 G, 4v4 A"),
